@@ -8,6 +8,9 @@ pub struct Args {
 
     #[arg(short, long)]
     pub path: Option<String>,
+
+    #[arg(short, long)]
+    pub name: Option<String>,
 }
 
 #[cfg(test)]
