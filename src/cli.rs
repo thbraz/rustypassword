@@ -5,6 +5,9 @@ use clap::Parser;
 pub struct Args {
     #[arg(short, long)]
     pub length: usize,
+
+    #[arg(short, long)]
+    pub path: Option<String>,
 }
 
 #[cfg(test)]
